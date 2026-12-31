@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AntigravityUsageTray/AntigravityUsageTray.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AntigravityUsageTray.Tests/AntigravityUsageTray.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+TestResults/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Release packages
+dist/
+*.zip
